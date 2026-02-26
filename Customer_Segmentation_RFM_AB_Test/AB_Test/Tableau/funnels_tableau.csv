@@ -1,0 +1,17 @@
+﻿event_name,user_id,percent,ab_test,group,group_name
+Acesso ao site,2747,100.0,recommender_system_test,A,recommender_system_test_A
+Visualização de Produto,1780,64.8,recommender_system_test,A,recommender_system_test_A
+Compra Concluída,872,31.74,recommender_system_test,A,recommender_system_test_A
+Adição ao Carrinho,824,30.0,recommender_system_test,A,recommender_system_test_A
+Acesso ao site,927,100.0,recommender_system_test,B,recommender_system_test_B
+Visualização de Produto,523,56.42,recommender_system_test,B,recommender_system_test_B
+Compra Concluída,256,27.62,recommender_system_test,B,recommender_system_test_B
+Adição ao Carrinho,255,27.51,recommender_system_test,B,recommender_system_test_B
+Acesso ao site,5466,100.0,interface_eu_test,A,interface_eu_test_A
+Visualização de Produto,3639,66.58,interface_eu_test,A,interface_eu_test_A
+Compra Concluída,1931,35.33,interface_eu_test,A,interface_eu_test_A
+Adição ao Carrinho,1756,32.13,interface_eu_test,A,interface_eu_test_A
+Acesso ao site,5383,100.0,interface_eu_test,B,interface_eu_test_B
+Visualização de Produto,3527,65.52,interface_eu_test,B,interface_eu_test_B
+Adição ao Carrinho,1812,33.66,interface_eu_test,B,interface_eu_test_B
+Compra Concluída,1782,33.1,interface_eu_test,B,interface_eu_test_B
